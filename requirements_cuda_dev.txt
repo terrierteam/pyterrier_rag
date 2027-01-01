@@ -1,7 +1,7 @@
 pytest
 pytest-cov
 pytest-subtests
-pytest-json-report
+pytest-ctrf-report>=0.1.4
 ruff
 bert_score
 evaluate # used by bertscore
